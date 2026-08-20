@@ -8,109 +8,112 @@
       rel="shortcut icon"
       href="pizza-removebg-preview.png"
       type="image/x-icon"
-      <link rel="stylesheet" href="style.css"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- section : Header -->
-    <header>
-      <h1>Form Pemesanan Pizza</h1>
-      <p><em>pizza lezat cepat sampai ke rumah anda 😘</em></p>
+      <div class="container">
+        <!-- Header -->
+  <header>
+    <h1>Form Pemesanan Pizza</h1>
+    <p><em>pizza lezat cepat sampai ke rumah anda 😘</em></p>
 
-      <nav>
-        <a href="#menu">lihat menu</a> | <a href="#order">pesan sekarang</a> |
-        <a href="#contact">kontak kami</a> |
-      </nav>
-      <hr />
-    </header>
+    <nav>
+      <a href="#menu">lihat menu</a> | <a href="#order">pesan sekarang</a> |
+      <a href="#contact">kontak kami</a> |
+    </nav>
+    <hr />
+  </header>
 
-    <!-- Section : promo -->
+  <!-- Section : promo -->
+  <section>
+    <h3>Promo hari ini!!</h3>
+    <img src="promo pizza.jpg" alt="Promo Pizza" width="250" />
+    <p><mark>Diskon 50%</mark> untuk pizza berukuran besar!!</p>
+
+    <ul>
+      <li>Rotinya empuk.</li>
+      <li>Topingnya lezat.</li>
+      <li>Harganya murah.</li>
+    </ul>
     <section>
-      <h3>Promo hari ini!!</h3>
-      <img src="promo pizza.jpg" alt="Promo Pizza" width="500" />
-      <p><mark>Diskon 50%</mark> untuk pizza berukuran besar!!</p>
-
-      <ul>
-        <li>Rotinya empuk.</li>
-        <li>Topingnya lezat.</li>
-        <li>Harganya murah.</li>
-      </ul>
-      <section>
-      </section>
-
-    <!-- Section : menu -->
-     <section id="menu"></section>
-    
-      <h3>Menu kami</h3>
-      <table border="1">
-        <tr>
-          <th>Nama</th>
-          <th>Ukuran</th>
-          <th>Harga</th>
-        </tr>
-        <tr>
-          <td>Pizza Margareta</td>
-          <td>kecil</td>
-          <td>Rp. 20.000</td>
-        </tr>
-        <tr>
-          <td>Pizza Mushroom</td>
-          <td>sedang</td>
-          <td>Rp. 25.000</td>
-        </tr>
-        <tr>
-          <td>Pizza Pepperoni</td>
-          <td>besar</td>
-          <td>Rp. 30.000</td>
-        </tr>
-      </table>
-    </section>
-    <!-- Section : order form -->
-    <section id="order">
-      <h3>pesan disini:</h3>
-      <form action="https://formspree.io/f/mvkppjkz" method="POST">
-        <label for="pemesan">Nama anda:</label><br />
-        <input type="text" id="pemesan" name="pemesanan" /><br /><br />
-
-        <label for="email">Email Anda:</label><br>
-        <input type="email" id="email" name="email" /><br>
-
-        <label for="menu">Ukuran Pizza:</label><br>
-        <select id="ukuran" name="ukuran">
-          <option value="small">small</option>
-          <option value=""medium>medium</option>
-          <option value="large">large</option>
-        </select><br><br>
-
-          <label for="toping">PILIH Topping:</label>
-          <br><input type="checkbox"  name="Toping" value="jamur"> Jamur
-          <br><input type="checkbox"  name="Toping" value="sosis"> sosis
-          <br><input type="checkbox"  name="Toping" value="keju"> keju <br><br>
-
-          <label for="">Pilih jenis saus: </label>
-          <br><input type="radio" id="Saus" name="saus" value="Saus tomat"> Saus tomat
-          <br><input type="radio" id="Saus" name="saus" value="Saus sambal"> Saus Sambal
-          <br><input type="radio" id="Saus" name="saus" value="Saus BBQ"> Saus BBQ <br><br>
-
-          <label for="">catatan:</label>
-          <br><textarea name="CATATAN" id="" cols="45" rows="6"></textarea>
-
-          <br><br><button type="submit">kirim pesanan</button>
-
-        </select>
-      </form>
     </section>
 
-    <!-- Section : Contact -->
-    <section id="contact">
-       <h3>kontak kami</h3>
-       <p>📍 Jl. Sukamakmur, kab.jonggol, Jawa Barat</p>
-       <P>📞 <a target="_blank" href="https://wa.me/6285156256177?text=Halo%20Saya%20Mau%20Pesan%20Pizza">+62 851-5625-6177</a></P>
-       <p>📩 <a href="mailto:ariqfathi@gmail.com">ariqfathi@gmail.com</a></p>
-    </section>
+  <!-- Section : menu -->
+   <section id="menu"></section>
+  
+    <h3 class="judul">Menu kami</h3>
+    <table border="1">
+      <tr>
+        <th>Nama</th>
+        <th>Ukuran</th>
+        <th>Harga</th>
+      </tr>
+      <tr>
+        <td>Pizza Margareta</td>
+        <td>kecil</td>
+        <td>Rp. 20.000</td>
+      </tr>
+      <tr>
+        <td>Pizza Mushroom</td>
+        <td>sedang</td>
+        <td>Rp. 25.000</td>
+      </tr>
+      <tr>
+        <td>Pizza Pepperoni</td>
+        <td>besar</td>
+        <td>Rp. 30.000</td>
+      </tr>
+    </table>
+  </section>
+  <!-- Section : order form -->
+  <section id="order">
+    <h3 class="judul">pesan disini:</h3>
+    <form action="https://formspree.io/f/mvkppjkz" method="POST">
+      <label for="pemesan">Nama anda:</label><br />
+      <input type="text" id="pemesan" name="pemesanan" /><br /><br />
 
-    <!-- Footer -->
-    <footer>
+      <label for="email">Email Anda:</label><br>
+      <input type="email" id="email" name="email" /><br>
+
+      <label for="menu">Ukuran Pizza:</label><br>
+      <select id="ukuran" name="ukuran">
+        <option value="small">small</option>
+        <option value=""medium>medium</option>
+        <option value="large">large</option>
+      </select><br><br>
+
+        <label for="toping">PILIH Topping:</label>
+        <br><input type="checkbox"  name="Toping" value="jamur"> Jamur
+        <br><input type="checkbox"  name="Toping" value="sosis"> sosis
+        <br><input type="checkbox"  name="Toping" value="keju"> keju <br><br>
+
+        <label for="">Pilih jenis saus: </label>
+        <br><input type="radio" id="Saus" name="saus" value="Saus tomat"> Saus tomat
+        <br><input type="radio" id="Saus" name="saus" value="Saus sambal"> Saus Sambal
+        <br><input type="radio" id="Saus" name="saus" value="Saus BBQ"> Saus BBQ <br><br>
+
+        <label for="">catatan:</label>
+        <br><textarea name="CATATAN" id="" rows="6"></textarea>
+
+        <br><br><button type="submit">kirim pesanan</button>
+
+      </select>
+    </form>
+  </section>
+
+  <!-- Section : Contact -->
+  <section id="contact">
+     <h3 class="judul">kontak kami</h3>
+     <p>📍 Jl. Sukamakmur, kab.jonggol, Jawa Barat</p>
+     <P>📞 <a target="_blank" href="https://wa.me/6285156256177?text=Halo%20Saya%20Mau%20Pesan%20Pizza">+62 851-5625-6177</a></P>
+     <p>📩 <a href="mailto:ariqfathi@gmail.com">ariqfathi@gmail.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+  <body>
+    <!-- section : Header -->
       <hr>
       <p> &copy; 2026 Ariq's pizza. Reserved All right reserved</p>
     </footer>
